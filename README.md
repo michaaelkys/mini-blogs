@@ -9,5 +9,6 @@ Each post breaks down a security or forensics topic without heavy jargon, coveri
 ## Posts
 
 - [Can AI Be Trusted in Court? Testing How Often AI Makes Things Up in Investigation Timelines](can-ai-be-trusted-in-court.md)
+- [Worry about AI, then build with it](worry-about-ai-then-build-with-it.md)
 
 More posts will be added here as I keep exploring new topics in DFIR and cybersecurity.
